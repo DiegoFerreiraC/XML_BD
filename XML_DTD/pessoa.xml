@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE pessoa [
+   <!ELEMENT pessoa (nome, idade)>
+   <!ELEMENT nome (#PCDATA)>
+   <!ELEMENT idade (#PCDATA)>
+]>
+
+<pessoa>
+   <nome>Mateus</nome>
+   <idade>19</idade>
+</pessoa>

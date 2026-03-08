@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?> <!-- Declaração XML  -->
+
+<empresa> <!-- Elemento raiz -->
+
+    <funcionario id="1"> <!-- Elemento com atributo -->
+
+        <nome>Mateus Alexandre</nome> <!-- Elemento filho contendo dado de texto -->
+
+        <cargo>Analista de Sistemas</cargo> <!-- Outro elemento filho com informação do funcionário -->
+
+        <email>AlexandreMA@gmail.com</email> <!-- Elemento que armazena um dado específico -->
+
+    </funcionario> <!-- Fechamento do elemento funcionario -->
+
+</empresa> <!-- Fechamento do elemento raiz -->
